@@ -23,6 +23,10 @@ You can use draw.io for many kinds of diagrams, for example:
 | Network diagram | Showing how computers and devices are connected |
 | Organization chart | Showing the people in a team and who reports to whom |
 
+<img width="600" alt="A flowchart made in draw.io that shows how to fix a lamp: if the lamp is not plugged in, plug it in; if the bulb is burned out, replace the bulb; otherwise, repair the lamp" src="https://github.com/user-attachments/assets/ddf1f3d8-a21a-4abd-98c0-404bdf4295cc" />
+
+*Figure 1. A flowchart made in draw.io*
+
 ### Where your diagrams are saved
 
 draw.io does not keep your diagrams on its own servers. When you save a diagram, you choose where it goes:
@@ -34,12 +38,6 @@ draw.io does not keep your diagrams on its own servers. When you save a diagram,
 | **Dropbox**, **GitHub**, or **GitLab** | Storing diagrams with your other files or projects |
 
 Because draw.io does not store your diagrams, you do not need an account. You only sign in to a cloud service if you choose to save your diagram there.
-
-![Diagram showing how draw.io works: you create a diagram in the draw.io editor in your browser, then save it to your device or to a cloud service you choose](
-<img width="955" height="482" alt="image" src="https://github.com/user-attachments/assets/ddf1f3d8-a21a-4abd-98c0-404bdf4295cc" />
-)
-
-*Figure 1. How draw.io works*
 
 ### Other ways to use draw.io
 
