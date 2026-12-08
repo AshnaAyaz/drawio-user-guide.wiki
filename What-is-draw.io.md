@@ -35,7 +35,9 @@ draw.io does not keep your diagrams on its own servers. When you save a diagram,
 
 Because draw.io does not store your diagrams, you do not need an account. You only sign in to a cloud service if you choose to save your diagram there.
 
-![Diagram showing how draw.io works: you create a diagram in the draw.io editor in your browser, then save it to your device or to a cloud service you choose](image-link)
+![Diagram showing how draw.io works: you create a diagram in the draw.io editor in your browser, then save it to your device or to a cloud service you choose](
+<img width="955" height="482" alt="image" src="https://github.com/user-attachments/assets/ddf1f3d8-a21a-4abd-98c0-404bdf4295cc" />
+)
 
 *Figure 1. How draw.io works*
 
