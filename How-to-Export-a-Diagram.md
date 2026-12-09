@@ -13,7 +13,9 @@ Export your diagram as an image or a PDF, so you can add it to a document, a pre
 1. From the menu, select **File** > **Export as**.
 2. Select a format, for example **PNG**.
 
-   ![[The File menu with Export as open, showing the list of formats](https://claude.ai/chat/image-link)](image-link)
+   
+<img width="295" height="311" alt="image" src="https://github.com/user-attachments/assets/55071a88-d43c-4a45-a89b-51382bee8712" />
+
 
    *Figure 1. Choosing an export format*
 
@@ -25,11 +27,16 @@ Export your diagram as an image or a PDF, so you can add it to a document, a pre
 
 4. Click **Export**.
 
-   ![[The PNG export options, with the Export button highlighted](https://claude.ai/chat/image-link)](image-link)
+<img width="296" height="220" alt="image" src="https://github.com/user-attachments/assets/805592e7-bfcb-4233-9f35-8845fc7ac967" />
+
 
    *Figure 2. The export options*
 
 5. Choose where to save the file, for example **Device**, and then click **Save**.
+
+<img width="300" height="149" alt="image" src="https://github.com/user-attachments/assets/07f72f4c-cbb7-44e8-9a2a-e01fb60b5f06" />
+
+*Figure 3. Save*
 
 ## Result
 
