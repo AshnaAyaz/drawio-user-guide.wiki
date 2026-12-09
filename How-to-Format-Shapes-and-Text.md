@@ -19,7 +19,8 @@ Change the colours of your shapes and the look of their text, so your diagram is
 4. To change the outline colour, click the colour box next to **Line**, and then select a colour.
 
 
-<img width="115" height="304" alt="image" src="https://github.com/user-attachments/assets/168201d1-6d05-4e60-9e52-eb37f880f811" />
+<img width="170" height="435" alt="image" src="https://github.com/user-attachments/assets/f0758e30-49a3-46f5-b5e0-6542e735713c" />
+
 
 
    *Figure 1. The Style tab in the Format panel*
@@ -31,7 +32,8 @@ Change the colours of your shapes and the look of their text, so your diagram is
 5. With the shape still selected, click the **Text** tab.
 6. Change the font, size, or colour of the text.
 
-<img width="127" height="284" alt="image" src="https://github.com/user-attachments/assets/74327628-25d6-4735-a69f-45427f177264" />
+<img width="196" height="430" alt="image" src="https://github.com/user-attachments/assets/f938823c-4e3b-4dc2-b8b6-434096178d83" />
+
 
 
    *Figure 2. The Text tab in the Format panel*
@@ -40,7 +42,8 @@ Change the colours of your shapes and the look of their text, so your diagram is
 
 The shape and its text show your new colours and text style.
 
-<img width="223" height="94" alt="image" src="https://github.com/user-attachments/assets/6922faf2-8a0e-406d-b41f-1e6c14847094" />
+<img width="305" height="123" alt="image" src="https://github.com/user-attachments/assets/b745f535-8652-4a57-9319-9de6b19f10e1" />
+
 
 
 *Figure 3. A formatted shape*
