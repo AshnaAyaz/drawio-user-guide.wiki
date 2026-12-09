@@ -22,7 +22,7 @@ A **page** is one drawing area in a diagram file. A single diagram file can have
  
 Use pages to keep related diagrams together, for example an overview on one page and the details on another.
  
-![Diagram showing a draw.io file that contains two pages; the first page has two shapes joined by a connector](image-link)
+<img width="953" height="425" alt="image" src="https://github.com/user-attachments/assets/422fce25-93c1-4ca6-925b-ff91f24692aa" />
  
 *Figure 1. Shapes, connectors, and pages in a diagram file*
  
