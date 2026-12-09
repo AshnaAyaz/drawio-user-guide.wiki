@@ -15,9 +15,11 @@ To learn what shapes and connectors are, see [[Shapes, Connectors, and Pages]].
 1. In the shape library on the left, find the shape you want, for example the rectangle in the **General** group.
 2. Drag the shape onto the drawing area.
 
-   ![[The shape library on the left, with a rectangle being dragged onto the drawing area](https://claude.ai/chat/image-link)](image-link)
+   ![[The shape library on the left side of the editor, showing the General group of shapes and the More Shapes button](https://claude.ai/chat/YOUR-SCREENSHOT-3)](YOUR-SCREENSHOT-3)
 
-   *Figure 1. Dragging a shape from the shape library*
+   *Figure 1. The shape library*
+
+   > **Tip:** To see more groups of shapes, click **+ More Shapes** at the bottom of the shape library. Select the groups you want, such as **Flowchart**, and click **Apply**.
 
 3. To add text, double-click the shape and type. Click outside the shape when you finish.
 
@@ -40,7 +42,7 @@ To learn what shapes and connectors are, see [[Shapes, Connectors, and Pages]].
 
 Your shapes are joined by a connector. When you move either shape, the connector stays attached.
 
-![[Two shapes labelled "Start" and "Step 1", joined by an arrow](https://claude.ai/chat/image-link)](image-link)
+![[Two oval shapes on the drawing area, joined by an arrow](https://claude.ai/chat/YOUR-SCREENSHOT-4)](YOUR-SCREENSHOT-4)
 
 *Figure 3. Two connected shapes*
 
