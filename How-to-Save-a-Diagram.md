@@ -13,9 +13,7 @@ Save your diagram so you can open it and keep working on it later. When you fini
 
 1. From the menu, select **File** > **Save as**.
 
-   
-<img width="179" height="293" alt="image" src="https://github.com/user-attachments/assets/a33a4460-44f5-4b7c-9007-48fbf23f1c1d" />
-
+   <img width="300" alt="The File menu in draw.io, with Save as selected" src="https://github.com/user-attachments/assets/a33a4460-44f5-4b7c-9007-48fbf23f1c1d" />
 
    *Figure 1. The File menu*
 
@@ -23,8 +21,8 @@ Save your diagram so you can open it and keep working on it later. When you fini
 3. Choose where to save the diagram:
    - To save it on your computer, select **Device**.
    - To save it in the cloud, select **Google Drive**, **OneDrive**, **Dropbox**, **GitHub**, or **GitLab**.
-<img width="413" height="386" alt="image" src="https://github.com/user-attachments/assets/5a0f1922-8dbf-42f5-a7f9-5133881fd3d8" />
 
+<img width="400" alt="The Save as window, showing the file name and the places you can save the diagram" src="https://github.com/user-attachments/assets/5a0f1922-8dbf-42f5-a7f9-5133881fd3d8" />
 
    *Figure 2. Choosing where to save*
 
