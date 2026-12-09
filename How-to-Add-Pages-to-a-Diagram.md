@@ -1,8 +1,8 @@
 ## Summary
 
-Export your diagram as an image or a PDF, so you can add it to a document, a presentation, or a web page. When you finish this task, you have a copy of your diagram in the format you chose.
+Add more pages to a diagram file, so you can keep related diagrams together, such as an overview and its details. You also learn how to rename and remove pages. When you finish this task, your diagram file has the pages you need.
 
-> **Save or export?** **Save** keeps your diagram as a `.drawio` file that you can edit later. **Export** makes a copy in another format, such as PNG or PDF, for use in other programs. See [[Export Formats]].
+To learn what a page is, see [[Shapes, Connectors, and Pages]].
 
 ## Prerequisites
 
@@ -10,51 +10,52 @@ Export your diagram as an image or a PDF, so you can add it to a document, a pre
 
 ## Steps
 
-1. From the menu, select **File** > **Export as**.
-2. Select a format, for example **PNG**.
+### Add a page
 
-   
-<img width="295" height="311" alt="image" src="https://github.com/user-attachments/assets/55071a88-d43c-4a45-a89b-51382bee8712" />
+1. At the bottom of the editor, find the page tabs. A new diagram has one tab, called **Page-1**.
+2. Click the **+** button next to the page tabs.
 
+   A new, empty page opens.
 
-   *Figure 1. Choosing an export format*
+   ![[The bottom of the editor, showing the plus button and the Page-1 tab](https://claude.ai/chat/YOUR-SCREENSHOT-3-BOTTOM)](YOUR-SCREENSHOT-3-BOTTOM)
 
-   The export options open.
+   *Figure 1. The page tabs and the plus button*
 
-3. Check the options, for example the size or whether to include a background.
+### Rename a page
 
-   > **Tip:** For a PNG, SVG, or PDF, you can select the option to include a copy of the diagram. You can then open the exported file in draw.io and keep editing it.
+3. Right-click the page tab, and select **Rename Page**.
+4. Type a new name, for example `Overview`, and click **Rename**.
 
-4. Click **Export**.
+   ![[The right-click menu on a page tab, with Rename Page highlighted](https://claude.ai/chat/image-link)](image-link)
 
-<img width="296" height="220" alt="image" src="https://github.com/user-attachments/assets/805592e7-bfcb-4233-9f35-8845fc7ac967" />
+   *Figure 2. Renaming a page*
 
+### Switch between pages
 
-   *Figure 2. The export options*
+5. Click the tab of the page you want to see.
 
-5. Choose where to save the file, for example **Device**, and then click **Save**.
+### Remove a page (optional)
 
-<img width="300" height="149" alt="image" src="https://github.com/user-attachments/assets/07f72f4c-cbb7-44e8-9a2a-e01fb60b5f06" />
+6. Right-click the page tab, and select **Remove Page**.
 
-*Figure 3. Save*
+   > **Tip:** If you remove a page by mistake, press **Ctrl + Z** (**Cmd + Z** on a Mac) to undo.
 
 ## Result
 
-A copy of your diagram is saved in the format you chose. Your original diagram does not change.
+Your diagram file has more than one page. Each page has its own tab with its own name.
 
 ## Example
 
-You want to add your flowchart to a Word document.
+You want to keep a process and its contact list in one file.
 
-1. Select **File** > **Export as** > **PNG**.
-2. Click **Export**.
-3. Select **Device**, and click **Save**.
-4. In Word, insert the PNG file as a picture.
+1. Rename **Page-1** to `Process`.
+2. Click **+** to add a page.
+3. Rename the new page to `Contacts`.
 
-Your flowchart now appears in the document.
+Your file now has two tabs: **Process** and **Contacts**.
 
 ## Related topics
 
-- [[Export Formats]]
+- [[Shapes, Connectors, and Pages]]
 - [[How to Save a Diagram]]
-- [[What is draw.io]]
+- [[How to Export a Diagram]]
