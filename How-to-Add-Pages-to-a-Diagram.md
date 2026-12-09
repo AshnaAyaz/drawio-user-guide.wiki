@@ -17,8 +17,7 @@ To learn what a page is, see [[Shapes, Connectors, and Pages]].
 
    A new, empty page opens.
 
-<img width="232" height="71" alt="image" src="https://github.com/user-attachments/assets/513adf71-2708-4099-a5ef-631414de375b" />
-
+   <img width="400" alt="The bottom of the editor, showing the plus button and the page tabs" src="https://github.com/user-attachments/assets/513adf71-2708-4099-a5ef-631414de375b" />
 
    *Figure 1. The page tabs and the plus button*
 
@@ -27,9 +26,7 @@ To learn what a page is, see [[Shapes, Connectors, and Pages]].
 3. Right-click the page tab, and select **Rename Page**.
 4. Type a new name, for example `Overview`, and click **Rename**.
 
-   
-<img width="503" height="155" alt="image" src="https://github.com/user-attachments/assets/4a0737b6-ef32-43b7-a170-52114ec0dbee" />
-
+   <img width="600" alt="The menu that opens when you right-click a page tab, with options including Duplicate Page, Rename Page, and Remove Page" src="https://github.com/user-attachments/assets/4a0737b6-ef32-43b7-a170-52114ec0dbee" />
 
    *Figure 2. Renaming a page*
 
