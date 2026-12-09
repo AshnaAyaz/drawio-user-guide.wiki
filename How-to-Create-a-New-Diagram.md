@@ -11,7 +11,7 @@ You do not need an account to create a diagram.
 
 ## Steps
 
-1. Go to [[app.diagrams.net](https://app.diagrams.net/)].
+1. Go to [app.diagrams.net](https://app.diagrams.net/).
 
    The draw.io editor opens in your browser.
 
@@ -21,7 +21,7 @@ You do not need an account to create a diagram.
 
    The template library opens.
 
-<img width="583" height="366" alt="image" src="https://github.com/user-attachments/assets/ec857f1f-b076-4adb-a142-695e057487f1" />
+<img height="366" alt="image" src="https://github.com/user-attachments/assets/ec857f1f-b076-4adb-a142-695e057487f1" />
 
    *Figure 1. The template library*
 
@@ -35,7 +35,7 @@ You do not need an account to create a diagram.
 
 A new diagram opens in the editor. You see the shape library on the left, the drawing area in the middle, and the **Format** panel on the right.
 
-<img width="958" height="439" alt="image" src="https://github.com/user-attachments/assets/8a35d632-167f-4e97-ba6d-d9f1c8d77fe4" />
+<img width="600" alt="The draw.io editor with a new blank diagram: the menu at the top, the shape library on the left, an empty page with a grid in the middle, and the Format panel on the right" src="https://github.com/user-attachments/assets/8a35d632-167f-4e97-ba6d-d9f1c8d77fe4" />
 
 *Figure 2. A new blank diagram*
 
