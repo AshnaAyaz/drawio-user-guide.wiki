@@ -18,7 +18,9 @@ Change the colours of your shapes and the look of their text, so your diagram is
 3. To change the inside colour, click the colour box next to **Fill**, and then select a colour.
 4. To change the outline colour, click the colour box next to **Line**, and then select a colour.
 
-   ![[The Format panel on the right, with the Style tab open and the Fill and Line colour options highlighted](https://claude.ai/chat/image-link)](image-link)
+
+<img width="115" height="304" alt="image" src="https://github.com/user-attachments/assets/168201d1-6d05-4e60-9e52-eb37f880f811" />
+
 
    *Figure 1. The Style tab in the Format panel*
 
@@ -29,7 +31,8 @@ Change the colours of your shapes and the look of their text, so your diagram is
 5. With the shape still selected, click the **Text** tab.
 6. Change the font, size, or colour of the text.
 
-   ![[The Format panel with the Text tab open, showing the font, size, and colour options](https://claude.ai/chat/image-link)](image-link)
+<img width="127" height="284" alt="image" src="https://github.com/user-attachments/assets/74327628-25d6-4735-a69f-45427f177264" />
+
 
    *Figure 2. The Text tab in the Format panel*
 
@@ -37,7 +40,8 @@ Change the colours of your shapes and the look of their text, so your diagram is
 
 The shape and its text show your new colours and text style.
 
-![[A shape with an orange fill, a dark outline, and bold text](https://claude.ai/chat/image-link)](image-link)
+<img width="223" height="94" alt="image" src="https://github.com/user-attachments/assets/6922faf2-8a0e-406d-b41f-1e6c14847094" />
+
 
 *Figure 3. A formatted shape*
 
