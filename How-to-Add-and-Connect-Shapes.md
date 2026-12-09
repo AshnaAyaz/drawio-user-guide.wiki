@@ -15,7 +15,7 @@ To learn what shapes and connectors are, see [[Shapes, Connectors, and Pages]].
 1. In the shape library on the left, find the shape you want, for example the rectangle in the **General** group.
 2. Drag the shape onto the drawing area.
 
-   ![[The shape library on the left side of the editor, showing the General group of shapes and the More Shapes button](https://claude.ai/chat/YOUR-SCREENSHOT-3)](YOUR-SCREENSHOT-3)
+<img width="107" height="385" alt="image" src="https://github.com/user-attachments/assets/cd0f6857-818b-40d5-a9c5-9973cc8bb2b7" />
 
    *Figure 1. The shape library*
 
@@ -32,19 +32,16 @@ To learn what shapes and connectors are, see [[Shapes, Connectors, and Pages]].
 
 6. Drag from one of the blue arrows to the second shape, and release the mouse button.
 
-   ![[Two shapes on the drawing area, with a connector being dragged from the blue arrow of the first shape to the second shape](https://claude.ai/chat/image-link)](image-link)
-
-   *Figure 2. Connecting two shapes*
-
 > **Tip:** To add a new shape that is already connected, point to a shape and click one of its blue arrows. draw.io adds a copy of the shape and connects it.
 
 ## Result
 
 Your shapes are joined by a connector. When you move either shape, the connector stays attached.
 
-![[Two oval shapes on the drawing area, joined by an arrow](https://claude.ai/chat/YOUR-SCREENSHOT-4)](YOUR-SCREENSHOT-4)
+<img width="244" height="86" alt="image" src="https://github.com/user-attachments/assets/5946f103-4aac-421a-bc21-aed31969599a" />
 
-*Figure 3. Two connected shapes*
+
+*Figure 2. Two connected shapes*
 
 ## Example
 
