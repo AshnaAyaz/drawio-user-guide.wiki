@@ -15,7 +15,7 @@ To learn what shapes and connectors are, see [[Shapes, Connectors, and Pages]].
 1. In the shape library on the left, find the shape you want, for example the rectangle in the **General** group.
 2. Drag the shape onto the drawing area.
 
-<img width="107" height="385" alt="image" src="https://github.com/user-attachments/assets/cd0f6857-818b-40d5-a9c5-9973cc8bb2b7" />
+   <img width="300" alt="The shape library on the left side of the editor, showing the General group of shapes" src="https://github.com/user-attachments/assets/cd0f6857-818b-40d5-a9c5-9973cc8bb2b7" />
 
    *Figure 1. The shape library*
 
@@ -38,8 +38,7 @@ To learn what shapes and connectors are, see [[Shapes, Connectors, and Pages]].
 
 Your shapes are joined by a connector. When you move either shape, the connector stays attached.
 
-<img width="244" height="86" alt="image" src="https://github.com/user-attachments/assets/5946f103-4aac-421a-bc21-aed31969599a" />
-
+<img width="600" alt="Two oval shapes on the drawing area, joined by an arrow" src="https://github.com/user-attachments/assets/5946f103-4aac-421a-bc21-aed31969599a" />
 
 *Figure 2. Two connected shapes*
 
