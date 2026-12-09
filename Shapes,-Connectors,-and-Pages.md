@@ -22,7 +22,8 @@ A **page** is one drawing area in a diagram file. A single diagram file can have
  
 Use pages to keep related diagrams together, for example an overview on one page and the details on another.
  
-<img width="953" height="425" alt="image" src="https://github.com/user-attachments/assets/422fce25-93c1-4ca6-925b-ff91f24692aa" />
+<img width="952" height="425" alt="image" src="https://github.com/user-attachments/assets/79e1df53-489e-4bba-83a2-2dde60d42a4b" />
+
  
 *Figure 1. Shapes, connectors, and pages in a diagram file*
  
