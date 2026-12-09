@@ -32,3 +32,5 @@ This guide was written by Ashna Ayaz as an individual technical writing project.
 ## Video tutorial
 Watch the video: [Make your first flowchart in draw.io](https://github.com/user-attachments/assets/cdb83d20-08d0-4b35-bb88-9552faca0654) (1.5 minutes)
 
+[Watch on YouTube](https://youtu.be/7w3RDMljTB0)
+
