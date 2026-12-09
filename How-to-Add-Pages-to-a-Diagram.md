@@ -17,7 +17,8 @@ To learn what a page is, see [[Shapes, Connectors, and Pages]].
 
    A new, empty page opens.
 
-   ![[The bottom of the editor, showing the plus button and the Page-1 tab](https://claude.ai/chat/YOUR-SCREENSHOT-3-BOTTOM)](YOUR-SCREENSHOT-3-BOTTOM)
+<img width="232" height="71" alt="image" src="https://github.com/user-attachments/assets/513adf71-2708-4099-a5ef-631414de375b" />
+
 
    *Figure 1. The page tabs and the plus button*
 
@@ -26,7 +27,9 @@ To learn what a page is, see [[Shapes, Connectors, and Pages]].
 3. Right-click the page tab, and select **Rename Page**.
 4. Type a new name, for example `Overview`, and click **Rename**.
 
-   ![[The right-click menu on a page tab, with Rename Page highlighted](https://claude.ai/chat/image-link)](image-link)
+   
+<img width="503" height="155" alt="image" src="https://github.com/user-attachments/assets/4a0737b6-ef32-43b7-a170-52114ec0dbee" />
+
 
    *Figure 2. Renaming a page*
 
